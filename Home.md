@@ -2,7 +2,7 @@
 
 If something goes wrong...
 
-1. Check current **tk-core** version, it must be at least 0.18.164 (config/core/core_api.yml)
+1. Check current **tk-core** version, it must be at least **0.18.164** (config/core/core_api.yml)
 
 2. Delete directory %APPDATA%/Roaming/Adobe/CEP/extensions/com.sg.basic.adobe and retry to start Premiere from the Shotgun Desktop App.
 
